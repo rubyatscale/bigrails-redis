@@ -20,7 +20,11 @@ Naming/FileName:
     - lib/bigrails-redis.rb
 
 RSpec/NotToNot:
-  Enabled: false
+  Enabled: true
 
 Sorbet:
   Enabled: false
+
+Style/StringLiterals:
+  Enabled: true
+  EnforcedStyle: double_quotes
